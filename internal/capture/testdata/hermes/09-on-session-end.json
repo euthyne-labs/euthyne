@@ -1,0 +1,1 @@
+{"hook_event_name": "on_session_end", "tool_name": null, "tool_input": null, "session_id": "20261019_101500_3f9a2c1d", "cwd": "${REPO}", "profile": "default", "extra": {"task_id": "task_01", "turn_id": "turn_01", "completed": true, "failed": false, "interrupted": false, "turn_exit_reason": "text_response(stop)", "model": "anthropic/claude-sonnet-4.6", "platform": "cli"}}

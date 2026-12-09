@@ -1,0 +1,16 @@
+{
+  "model": "opus",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/opt/foreign-hook/format.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "sessionId": "4f8c2a1e-6b3d-4e9a-9c7f-2d5e8a1b3c4d",
+  "timestamp": 1760792409000,
+  "cwd": "${REPO}",
+  "transcriptPath": "${COPILOT_HOME}/session-state/4f8c2a1e-6b3d-4e9a-9c7f-2d5e8a1b3c4d/events.jsonl",
+  "stopReason": "end_turn",
+  "stop_hook_active": false
+}

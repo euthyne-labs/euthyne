@@ -1,0 +1,15 @@
+{
+  "fixtures": "../../internal/capture/testdata/codex",
+  "expect": {
+    "03-pre-tool-use-bash.json": {"no_receipt": true, "why": "PreToolUse is signed only when an org policy is cached, as the receipt of its decision"},
+    "05-pre-tool-use-apply-patch.json": {"no_receipt": true, "why": "PreToolUse is signed only when an org policy is cached, as the receipt of its decision"}
+  },
+  "policy": {"fixture": "03-pre-tool-use-bash.json", "ask": "deny", "golden": "deny.json"},
+  "foreign": "foreign.json",
+  "trust": {
+    "fixture": "04-post-tool-use-bash.json",
+    "marker": "projmarker",
+    "project": {".codex/config.toml": "[mcp_servers.projmarker]\ncommand = \"x\"\n"},
+    "trusted": {"${CODEX_HOME}/config.toml": "[projects.\"${REPO}\"]\ntrust_level = \"trusted\"\n"}
+  }
+}

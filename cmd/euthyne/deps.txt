@@ -1,0 +1,17 @@
+github.com/euthyne-labs/euthyne/cmd/euthyne
+github.com/euthyne-labs/euthyne/internal/anchor
+github.com/euthyne-labs/euthyne/internal/anchor/ots
+github.com/euthyne-labs/euthyne/internal/apiclient
+github.com/euthyne-labs/euthyne/internal/capture
+github.com/euthyne-labs/euthyne/internal/config
+github.com/euthyne-labs/euthyne/internal/devicelogin
+github.com/euthyne-labs/euthyne/internal/fsutil
+github.com/euthyne-labs/euthyne/internal/jcs
+github.com/euthyne-labs/euthyne/internal/keys
+github.com/euthyne-labs/euthyne/internal/mandate
+github.com/euthyne-labs/euthyne/internal/otel
+github.com/euthyne-labs/euthyne/internal/policy
+github.com/euthyne-labs/euthyne/internal/receipt
+github.com/euthyne-labs/euthyne/internal/spool
+github.com/euthyne-labs/euthyne/internal/verify
+github.com/euthyne-labs/euthyne/internal/witness

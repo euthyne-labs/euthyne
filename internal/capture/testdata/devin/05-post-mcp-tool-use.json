@@ -1,0 +1,18 @@
+{
+  "agent_action_name": "post_mcp_tool_use",
+  "trajectory_id": "9b2f4c1e-5d7a-4e3b-8c6f-1a2b3c4d5e6f",
+  "execution_id": "c41d7e2a-0b9f-4a6e-9d31-7f5e8a2b6c10",
+  "timestamp": "2026-10-19T09:00:04.000Z",
+  "model_name": "Claude Sonnet 4",
+  "tool_info": {
+    "mcp_result": "...",
+    "mcp_server_name": "github",
+    "mcp_tool_arguments": {
+      "owner": "code-owner",
+      "perPage": 1,
+      "repo": "my-cool-repo",
+      "sha": "main"
+    },
+    "mcp_tool_name": "list_commits"
+  }
+}

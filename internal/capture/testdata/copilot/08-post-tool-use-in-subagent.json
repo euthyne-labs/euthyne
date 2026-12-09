@@ -1,0 +1,17 @@
+{
+  "sessionId": "4f8c2a1e-6b3d-4e9a-9c7f-2d5e8a1b3c4d",
+  "timestamp": 1760792407000,
+  "cwd": "${REPO}",
+  "toolName": "grep",
+  "toolArgs": {
+    "pattern": "hello",
+    "path": "${REPO}"
+  },
+  "toolResult": {
+    "resultType": "success",
+    "textResultForLlm": "README.md:1:hello!"
+  },
+  "agentId": "explore-7d1e2f",
+  "agentType": "explore",
+  "parentAgentId": "main"
+}

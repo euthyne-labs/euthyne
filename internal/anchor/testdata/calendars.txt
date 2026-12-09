@@ -1,0 +1,1 @@
+Euthyne anchor test fixture, stamped on the public OpenTimestamps calendars on 2026-10-12.

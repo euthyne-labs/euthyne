@@ -1,0 +1,10 @@
+{
+  "sessionId": "4f8c2a1e-6b3d-4e9a-9c7f-2d5e8a1b3c4d",
+  "timestamp": 1760792405000,
+  "cwd": "${REPO}",
+  "toolName": "view",
+  "toolArgs": {
+    "path": "${REPO}/missing.txt"
+  },
+  "error": "Path ${REPO}/missing.txt does not exist."
+}

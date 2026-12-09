@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "post_write_code": [
+      {
+        "command": "bash /opt/foreign-hook/format.sh",
+        "show_output": false
+      }
+    ]
+  }
+}

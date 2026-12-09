@@ -1,0 +1,19 @@
+{
+  "artifactDirectoryPath": "${GEMINI}/antigravity-cli/brain/4e999e5a-2203-413d-a4ac-76c45c167ea8",
+  "conversationId": "4e999e5a-2203-413d-a4ac-76c45c167ea8",
+  "error": "",
+  "modelName": "gemini-3.8-flash-high",
+  "stepIdx": 2,
+  "toolCall": {
+    "args": {
+      "AbsolutePath": "${REPO}/README.md",
+      "toolAction": "Viewing README.md",
+      "toolSummary": "View README.md"
+    },
+    "name": "view_file"
+  },
+  "transcriptPath": "${GEMINI}/antigravity-cli/brain/4e999e5a-2203-413d-a4ac-76c45c167ea8/.system_generated/logs/transcript_full.jsonl",
+  "workspacePaths": [
+    "${REPO}"
+  ]
+}

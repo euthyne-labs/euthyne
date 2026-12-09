@@ -1,0 +1,1 @@
+{"hook_event_name": "subagent_start", "tool_name": null, "tool_input": null, "session_id": "20261019_101500_3f9a2c1d", "cwd": "${REPO}", "profile": "default", "extra": {"parent_turn_id": "turn_01", "parent_subagent_id": null, "child_session_id": "20261019_101530_77aa01bc", "child_subagent_id": "sa_01", "child_role": "leaf", "child_goal": "summarise the notes file"}}

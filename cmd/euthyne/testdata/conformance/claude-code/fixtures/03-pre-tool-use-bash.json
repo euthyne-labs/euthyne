@@ -1,0 +1,1 @@
+{"session_id":"4d6f1c0e-91a2-4b7e-8f35-2a7c9e1b0d44","cwd":"${REPO}","hook_event_name":"PreToolUse","tool_name":"Bash","tool_input":{"command":"echo hello-from-mock","description":"Echo"},"tool_use_id":"toolu_conf_01","permission_mode":"default"}

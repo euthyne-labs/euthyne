@@ -1,0 +1,5 @@
+{
+  "fixtures": "../../internal/capture/testdata/devin",
+  "foreign": "foreign.json",
+  "no_trust": "no project-level settings are read into the mandate"
+}

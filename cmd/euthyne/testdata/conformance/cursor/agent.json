@@ -1,0 +1,10 @@
+{
+  "fixtures": "../../internal/capture/testdata/cursor",
+  "expect": {
+    "10-pre-tool-use-shell.json": {"no_receipt": true, "why": "the pre-tool event is signed only when an org policy is cached, as the receipt of its decision"}
+  },
+  "foreign": "foreign.json",
+  "claude_skip": {"fixture": "03-post-tool-use-shell.json", "inject": {"session_id": "cursor-conf-skip"}, "log": "skipped: a Claude Code hook ran inside Cursor"},
+  "trust": {"fixture": "03-post-tool-use-shell.json", "marker": "projmarker", "project": {".cursor/cli.json": "{\"permissions\":{\"deny\":[\"Shell(projmarker)\"]}}\n"}, "trusted": {"${CURSOR_DIR}/projects/conformance/.workspace-trusted": "{\"trustedAt\":\"2026-10-12T00:00:00.000Z\",\"workspacePath\":\"${REPO}\"}\n"}},
+  "policy": {"fixture": "10-pre-tool-use-shell.json", "ask": "deny", "golden": "deny.json", "shell": {"name": "Shell"}, "edit": {"name": "Write"}, "agent": {"id_field": "subagent_id", "type_field": "subagent_type"}, "session_field": "conversation_id", "post": "03-post-tool-use-shell.json"}
+}

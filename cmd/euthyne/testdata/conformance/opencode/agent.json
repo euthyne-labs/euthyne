@@ -1,0 +1,5 @@
+{
+  "fixtures": "../../internal/capture/testdata/opencode",
+  "siblings": {"team.js": "export const Mine = async () => ({});\n"},
+  "no_trust": "OpenCode has no workspace trust, project opencode.json always applies"
+}

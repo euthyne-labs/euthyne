@@ -1,0 +1,1 @@
+{"hook_event_name":"SessionError","session_id":"ses_eac7bf3e6ffeOw9ID9r4FCPwYT","cwd":"${REPO}","event":{"sessionID":"ses_eac7bf3e6ffeOw9ID9r4FCPwYT","error":{"name":"MessageAbortedError","data":{"message":"The operation was aborted."}}}}

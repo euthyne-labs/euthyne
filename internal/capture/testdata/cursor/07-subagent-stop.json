@@ -1,0 +1,32 @@
+{
+  "conversation_id": "8f0c3e7a-5b1d-4c2e-9a6f-2d7b1e4c9a10",
+  "generation_id": "3b1f5a2c-0d4e-4f6a-8b9c-1e2d3f4a5b6c",
+  "model": "claude-opus-4-7-thinking-max",
+  "model_id": "claude-opus-4-7",
+  "model_params": [
+    {
+      "id": "thinking",
+      "value": "true"
+    }
+  ],
+  "hook_event_name": "subagentStop",
+  "cursor_version": "2.6.11",
+  "workspace_roots": [
+    "${REPO}"
+  ],
+  "user_email": "dev@example.com",
+  "transcript_path": "${CURSOR_DIR}/projects/repo/agent-transcripts/8f0c3e7a-5b1d-4c2e-9a6f-2d7b1e4c9a10.txt",
+  "subagent_type": "explore",
+  "status": "completed",
+  "task": "find the readme",
+  "description": "Exploring",
+  "summary": "README.md is at the root",
+  "duration_ms": 4000,
+  "message_count": 3,
+  "tool_call_count": 2,
+  "loop_count": 0,
+  "modified_files": [
+    "README.md"
+  ],
+  "agent_transcript_path": null
+}

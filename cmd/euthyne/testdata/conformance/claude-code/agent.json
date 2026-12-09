@@ -1,0 +1,9 @@
+{
+  "fixtures": "testdata/conformance/claude-code/fixtures",
+  "expect": {
+    "03-pre-tool-use-bash.json": {"no_receipt": true, "why": "PreToolUse is signed only when an org policy is cached, as the receipt of its decision"}
+  },
+  "policy": {"fixture": "03-pre-tool-use-bash.json", "ask": "ask", "golden": "deny.json"},
+  "foreign": "foreign.json",
+  "no_trust": "Claude Code keeps no machine-readable trust record, project settings always apply"
+}

@@ -1,0 +1,8 @@
+{
+  "hook_event_name": "SessionStart",
+  "session_id": "4f8c2a1e-6b3d-4e9a-9c7f-2d5e8a1b3c4d",
+  "timestamp": "2026-10-19T09:40:00.000Z",
+  "cwd": "${REPO}",
+  "source": "new",
+  "initial_prompt": "run echo then write the notes"
+}
