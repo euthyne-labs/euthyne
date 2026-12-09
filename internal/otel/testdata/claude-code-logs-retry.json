@@ -1,0 +1,39 @@
+{
+  "resourceLogs": [
+    {
+      "resource": {"attributes": [{"key": "service.name", "value": {"stringValue": "claude-code"}}]},
+      "scopeLogs": [
+        {
+          "logRecords": [
+            {
+              "body": {"stringValue": "claude_code.api_request"},
+              "attributes": [
+                {"key": "session.id", "value": {"stringValue": "otel-sess-1"}},
+                {"key": "event.name", "value": {"stringValue": "api_request"}},
+                {"key": "model", "value": {"stringValue": "claude-haiku-5"}},
+                {"key": "cost_usd", "value": {"doubleValue": 0.0004}},
+                {"key": "duration_ms", "value": {"intValue": 610}},
+                {"key": "input_tokens", "value": {"intValue": 300}},
+                {"key": "output_tokens", "value": {"intValue": 20}},
+                {"key": "request_id", "value": {"stringValue": "req_011CUa2"}}
+              ]
+            },
+            {
+              "body": {"stringValue": "claude_code.api_request"},
+              "attributes": [
+                {"key": "session.id", "value": {"stringValue": "otel-sess-1"}},
+                {"key": "event.name", "value": {"stringValue": "claude_code.api_request"}},
+                {"key": "model", "value": {"stringValue": "claude-sonnet-5"}},
+                {"key": "cost_usd", "value": {"stringValue": "0.0021"}},
+                {"key": "duration_ms", "value": {"stringValue": "900"}},
+                {"key": "input_tokens", "value": {"stringValue": "100"}},
+                {"key": "output_tokens", "value": {"stringValue": "50"}},
+                {"key": "request_id", "value": {"stringValue": "req_011CUa3"}}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

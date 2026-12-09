@@ -1,0 +1,15 @@
+{
+  "hook_event_name": "PostToolUse",
+  "session_id": "4f8c2a1e-6b3d-4e9a-9c7f-2d5e8a1b3c4d",
+  "timestamp": "2026-10-19T09:40:02.000Z",
+  "cwd": "${REPO}",
+  "tool_name": "Bash",
+  "tool_input": {
+    "command": "echo hello-from-mock",
+    "description": "Print a greeting"
+  },
+  "tool_result": {
+    "result_type": "success",
+    "text_result_for_llm": "hello-from-mock\n"
+  }
+}

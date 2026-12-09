@@ -1,0 +1,9 @@
+{
+  "fixtures": "../../internal/capture/testdata/hermes",
+  "expect": {
+    "11-pre-tool-call-terminal.json": {"no_receipt": true, "why": "the pre-tool event is signed only when an org policy is cached, as the receipt of its decision"}
+  },
+  "foreign": "foreign.yaml",
+  "no_trust": "no project-level settings are read into the mandate",
+  "policy": {"fixture": "11-pre-tool-call-terminal.json", "ask": "deny", "golden": "deny.json", "shell": {"name": "terminal"}, "edit": {"name": "write_file", "key": "path"}, "post": "03-post-tool-call-terminal.json"}
+}

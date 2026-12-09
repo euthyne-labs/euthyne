@@ -1,0 +1,44 @@
+{
+  "source": "https://docs.github.com/en/copilot/reference/hooks-reference",
+  "checkedOn": "2026-10-19",
+  "format": "camelCase",
+  "subagentFields": ["agentId", "agentType", "parentAgentId"],
+  "events": {
+    "sessionStart": {
+      "required": ["sessionId", "timestamp", "cwd", "source"],
+      "optional": ["initialPrompt"]
+    },
+    "sessionEnd": {
+      "required": ["sessionId", "timestamp", "cwd", "reason"],
+      "optional": []
+    },
+    "userPromptSubmitted": {
+      "required": ["sessionId", "timestamp", "cwd", "prompt"],
+      "optional": []
+    },
+    "preToolUse": {
+      "required": ["sessionId", "timestamp", "cwd", "toolName", "toolArgs"],
+      "optional": []
+    },
+    "postToolUse": {
+      "required": ["sessionId", "timestamp", "cwd", "toolName", "toolArgs", "toolResult"],
+      "optional": []
+    },
+    "postToolUseFailure": {
+      "required": ["sessionId", "timestamp", "cwd", "toolName", "toolArgs", "error"],
+      "optional": []
+    },
+    "agentStop": {
+      "required": ["sessionId", "timestamp", "cwd", "transcriptPath", "stopReason", "stop_hook_active"],
+      "optional": []
+    },
+    "subagentStart": {
+      "required": ["sessionId", "timestamp", "cwd", "transcriptPath", "agentName"],
+      "optional": ["agentDisplayName", "agentDescription"]
+    },
+    "subagentStop": {
+      "required": ["sessionId", "timestamp", "cwd", "transcriptPath", "agentId", "agentType", "agentName", "response", "stopReason"],
+      "optional": ["agentDisplayName"]
+    }
+  }
+}

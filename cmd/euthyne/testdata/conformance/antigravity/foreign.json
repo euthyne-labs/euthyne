@@ -1,0 +1,11 @@
+{
+  "foreign-hook": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "/bin/sh /opt/foreign-hook/stop.sh",
+        "timeout": 10
+      }
+    ]
+  }
+}

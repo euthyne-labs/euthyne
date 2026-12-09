@@ -1,0 +1,10 @@
+model:
+  default: anthropic/claude-sonnet-4.6
+hooks:
+  pre_tool_call:
+    - matcher: "terminal"
+      command: "/opt/foreign-hook/block.sh"
+      timeout: 5
+  post_tool_call:
+    - command: /opt/foreign-hook/format.sh
+hooks_auto_accept: false

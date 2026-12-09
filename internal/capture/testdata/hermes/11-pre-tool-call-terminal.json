@@ -1,0 +1,1 @@
+{"hook_event_name": "pre_tool_call", "tool_name": "terminal", "tool_input": {"command": "echo hello-from-mock"}, "session_id": "20261019_101500_3f9a2c1d", "cwd": "${REPO}", "profile": "default", "extra": {"task_id": "task_01", "tool_call_id": "toolu_terminal01", "turn_id": "turn_01"}}

@@ -12,4 +12,17 @@ euthyne init
 
 Docs: https://docs.euthyne.com
 
-During the preview this repository hosts the release binaries and their checksums. The source moves here under Apache-2.0 at launch.
+## Build from source
+
+```sh
+go build ./cmd/euthyne
+go test ./...
+```
+
+Releases are built from the same commit as the source here, and their `checksums.txt` is signed with cosign keyless (`checksums.txt.sigstore.json`).
+
+The server and the dashboard are not in this repository. The conformance suite that runs the CLI against a live server stays with them, so the tests here cover the packages and the CLI without a server.
+
+## License
+
+Apache-2.0, see [LICENSE](LICENSE).

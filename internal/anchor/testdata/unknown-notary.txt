@@ -1,0 +1,1 @@
+Euthyne anchor test fixture with an attestation from a notary the verifier does not know.

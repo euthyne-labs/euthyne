@@ -1,0 +1,1 @@
+{"hook_event_name":"SessionDeleted","session_id":"ses_eac7bf3e6ffeOw9ID9r4FCPwYT","cwd":"${REPO}","event":{"sessionID":"ses_eac7bf3e6ffeOw9ID9r4FCPwYT","info":{"id":"ses_eac7bf3e6ffeOw9ID9r4FCPwYT","slug":"quick-wizard","projectID":"global","directory":"${REPO}","title":"run echo then write notes","version":"1.18.31","time":{"created":1792401971791,"updated":1792401974088}}}}

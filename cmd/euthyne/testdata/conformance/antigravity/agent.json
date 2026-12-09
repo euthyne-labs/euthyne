@@ -1,0 +1,13 @@
+{
+  "fixtures": "../../internal/capture/testdata/antigravity",
+  "foreign": "foreign.json",
+  "event_args": {
+    "01-session-start.json": "SessionStart",
+    "02-post-tool-use-view-file.json": "PostToolUse",
+    "03-post-tool-use-write-to-file.json": "PostToolUse",
+    "04-post-tool-use-replace-file-content.json": "PostToolUse",
+    "05-post-tool-use-run-command.json": "PostToolUse",
+    "06-stop.json": "Stop"
+  },
+  "no_trust": "only user settings are read into the mandate"
+}

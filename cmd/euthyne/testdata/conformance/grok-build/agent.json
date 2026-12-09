@@ -1,0 +1,12 @@
+{
+  "fixtures": "../../internal/capture/testdata/grok",
+  "expect": {
+    "09-stop-teardown.json": {"no_receipt": true, "why": "payload-keyed: the Stop Grok Build fires while tearing the session down"},
+    "03-pre-tool-use-shell.json": {"no_receipt": true, "why": "the pre-tool event is signed only when an org policy is cached, as the receipt of its decision"},
+    "05-pre-tool-use-write.json": {"no_receipt": true, "why": "the pre-tool event is signed only when an org policy is cached, as the receipt of its decision"}
+  },
+  "foreign": "foreign.json",
+  "claude_skip": {"fixture": "04-post-tool-use-shell.json", "log": "skipped: a Claude Code hook ran inside Grok Build"},
+  "trust": {"fixture": "04-post-tool-use-shell.json", "marker": "projmarker", "project": {".grok/config.toml": "[permission]\nallow = [\"Bash(projmarker *)\"]\n"}, "trusted": {"${GROK_HOME}/trusted_folders.toml": "[folders.\"${REPO}\"]\ntrusted = true\n"}},
+  "policy": {"fixture": "03-pre-tool-use-shell.json", "ask": "deny", "golden": "deny.json", "shell": {"name_field": "toolName", "name": "run_terminal_command", "input_field": "toolInput"}, "edit": {"name_field": "toolName", "name": "write", "input_field": "toolInput"}, "agent": {"id_field": "subagentId", "type_field": "subagentType"}, "session_field": "sessionId", "post": "04-post-tool-use-shell.json"}
+}

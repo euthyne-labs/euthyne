@@ -1,0 +1,28 @@
+{
+  "conversation_id": "8f0c3e7a-5b1d-4c2e-9a6f-2d7b1e4c9a10",
+  "generation_id": "3b1f5a2c-0d4e-4f6a-8b9c-1e2d3f4a5b6c",
+  "model": "claude-opus-4-7-thinking-max",
+  "model_id": "claude-opus-4-7",
+  "model_params": [
+    {
+      "id": "thinking",
+      "value": "true"
+    }
+  ],
+  "hook_event_name": "postToolUse",
+  "cursor_version": "2.6.11",
+  "workspace_roots": [
+    "${REPO}"
+  ],
+  "user_email": "dev@example.com",
+  "transcript_path": "${CURSOR_DIR}/projects/repo/agent-transcripts/8f0c3e7a-5b1d-4c2e-9a6f-2d7b1e4c9a10.txt",
+  "tool_name": "Shell",
+  "tool_input": {
+    "command": "echo hello-from-cursor",
+    "working_directory": "${REPO}"
+  },
+  "tool_output": "{\"exitCode\":0,\"stdout\":\"hello-from-cursor\\n\"}",
+  "tool_use_id": "toolu_shell_1",
+  "cwd": "${REPO}",
+  "duration": 412
+}

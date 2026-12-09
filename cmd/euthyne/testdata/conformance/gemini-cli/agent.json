@@ -1,0 +1,9 @@
+{
+  "fixtures": "../../internal/capture/testdata/gemini",
+  "expect": {
+    "10-before-tool-run-shell-command.json": {"no_receipt": true, "why": "the pre-tool event is signed only when an org policy is cached, as the receipt of its decision"}
+  },
+  "foreign": "foreign.json",
+  "trust": {"fixture": "03-after-tool-run-shell-command.json", "marker": "projmarker", "project": {".gemini/settings.json": "{\"tools\":{\"allowed\":[\"run_shell_command(projmarker)\"]}}\n"}, "trusted": {"${GEMINI_DIR}/trustedFolders.json": "{\"${REPO}\":\"TRUST_FOLDER\"}\n"}},
+  "policy": {"fixture": "10-before-tool-run-shell-command.json", "ask": "deny", "golden": "deny.json", "shell": {"name": "run_shell_command"}, "edit": {"name": "write_file"}, "post": "03-after-tool-run-shell-command.json"}
+}

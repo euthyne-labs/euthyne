@@ -1,0 +1,1 @@
+{"session_id": "87a4c39d-8f6d-48b0-89c1-3257f3759988", "transcript_path": "${GEMINI_DIR}/tmp/proj/chats/session-2026-10-19T09-26-87a4c39d.jsonl", "cwd": "${REPO}", "hook_event_name": "BeforeTool", "timestamp": "2026-10-19T09:26:23.901Z", "tool_name": "run_shell_command", "tool_input": {"command": "ls", "description": "list files"}}

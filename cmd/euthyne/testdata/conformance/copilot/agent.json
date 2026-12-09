@@ -1,0 +1,24 @@
+{
+  "fixtures": "../../internal/capture/testdata/copilot",
+  "expect": {
+    "12-pre-tool-use-bash.json": {"no_receipt": true, "why": "the pre-tool event is signed only when an org policy is cached, as the receipt of its decision"}
+  },
+  "foreign": "foreign.json",
+  "event_args": {
+    "01-session-start.json": "sessionStart",
+    "02-user-prompt-submitted.json": "userPromptSubmitted",
+    "03-post-tool-use-bash.json": "postToolUse",
+    "04-post-tool-use-create.json": "postToolUse",
+    "05-post-tool-use-edit-string-args.json": "postToolUse",
+    "06-post-tool-use-failure.json": "postToolUseFailure",
+    "07-subagent-start.json": "subagentStart",
+    "08-post-tool-use-in-subagent.json": "postToolUse",
+    "09-subagent-stop.json": "subagentStop",
+    "10-agent-stop.json": "agentStop",
+    "11-session-end.json": "sessionEnd",
+    "12-pre-tool-use-bash.json": "preToolUse"
+  },
+  "claude_skip": {"fixture": "claude-settings/post-tool-use.json", "log": "skipped: a Claude Code hook ran inside Copilot CLI"},
+  "no_trust": "folder trust is undocumented, so project settings never reach the mandate",
+  "policy": {"fixture": "12-pre-tool-use-bash.json", "ask": "deny", "golden": "deny.json", "shell": {"name_field": "toolName", "name": "bash", "input_field": "toolArgs", "encoded": true}, "edit": {"name_field": "toolName", "name": "create", "input_field": "toolArgs", "key": "path", "encoded": true}, "agent": {"id_field": "agentId", "type_field": "agentType"}, "session_field": "sessionId", "post": "03-post-tool-use-bash.json"}
+}

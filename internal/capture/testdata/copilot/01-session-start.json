@@ -1,0 +1,7 @@
+{
+  "sessionId": "4f8c2a1e-6b3d-4e9a-9c7f-2d5e8a1b3c4d",
+  "timestamp": 1760792400000,
+  "cwd": "${REPO}",
+  "source": "new",
+  "initialPrompt": "run echo then write the notes"
+}

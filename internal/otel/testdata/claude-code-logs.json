@@ -1,0 +1,100 @@
+{
+  "resourceLogs": [
+    {
+      "resource": {
+        "attributes": [
+          {"key": "service.name", "value": {"stringValue": "claude-code"}},
+          {"key": "service.version", "value": {"stringValue": "2.1.296"}},
+          {"key": "host.arch", "value": {"stringValue": "arm64"}},
+          {"key": "os.type", "value": {"stringValue": "darwin"}}
+        ]
+      },
+      "scopeLogs": [
+        {
+          "scope": {"name": "com.anthropic.claude_code.events", "version": "2.1.296"},
+          "logRecords": [
+            {
+              "timeUnixNano": "1760263200000000000",
+              "observedTimeUnixNano": "1760263200000000000",
+              "body": {"stringValue": "claude_code.user_prompt"},
+              "attributes": [
+                {"key": "user.id", "value": {"stringValue": "4f0c2a7d"}},
+                {"key": "user.email", "value": {"stringValue": "OTEL_MARKER_EMAIL@example.com"}},
+                {"key": "session.id", "value": {"stringValue": "otel-sess-1"}},
+                {"key": "terminal.type", "value": {"stringValue": "iTerm.app"}},
+                {"key": "event.name", "value": {"stringValue": "user_prompt"}},
+                {"key": "event.timestamp", "value": {"stringValue": "2026-10-12T10:00:00.000Z"}},
+                {"key": "event.sequence", "value": {"intValue": 1}},
+                {"key": "prompt.id", "value": {"stringValue": "550e8400-e29b-41d4-a716-446655440000"}},
+                {"key": "prompt_length", "value": {"stringValue": "44"}},
+                {"key": "prompt", "value": {"stringValue": "OTEL_MARKER_PROMPT list the files in the repo"}},
+                {"key": "prompt_text", "value": {"stringValue": "OTEL_MARKER_PROMPT list the files in the repo"}}
+              ]
+            },
+            {
+              "timeUnixNano": "1760263201000000000",
+              "body": {"stringValue": "claude_code.api_request"},
+              "attributes": [
+                {"key": "session.id", "value": {"stringValue": "otel-sess-1"}},
+                {"key": "event.name", "value": {"stringValue": "api_request"}},
+                {"key": "prompt.id", "value": {"stringValue": "550e8400-e29b-41d4-a716-446655440000"}},
+                {"key": "model", "value": {"stringValue": "claude-sonnet-5"}},
+                {"key": "cost_usd", "value": {"doubleValue": 0.012345}},
+                {"key": "cost_usd_micros", "value": {"intValue": "12345"}},
+                {"key": "duration_ms", "value": {"intValue": "2310"}},
+                {"key": "input_tokens", "value": {"intValue": "1200"}},
+                {"key": "output_tokens", "value": {"intValue": "340"}},
+                {"key": "cache_read_tokens", "value": {"intValue": "15000"}},
+                {"key": "cache_creation_tokens", "value": {"intValue": "800"}},
+                {"key": "request_id", "value": {"stringValue": "req_011CUa1"}},
+                {"key": "query_source", "value": {"stringValue": "main"}}
+              ]
+            },
+            {
+              "timeUnixNano": "1760263202000000000",
+              "body": {"stringValue": "claude_code.tool_result"},
+              "attributes": [
+                {"key": "session.id", "value": {"stringValue": "otel-sess-1"}},
+                {"key": "event.name", "value": {"stringValue": "tool_result"}},
+                {"key": "tool_name", "value": {"stringValue": "Bash"}},
+                {"key": "success", "value": {"stringValue": "true"}},
+                {"key": "duration_ms", "value": {"intValue": "41"}},
+                {"key": "tool_parameters", "value": {"stringValue": "{\"command\":\"cat OTEL_MARKER_TOOL_ARG\"}"}},
+                {"key": "tool_input", "value": {"stringValue": "{\"command\":\"cat OTEL_MARKER_TOOL_ARG\"}"}}
+              ]
+            },
+            {
+              "timeUnixNano": "1760263203000000000",
+              "body": {"stringValue": "claude_code.api_request"},
+              "attributes": [
+                {"key": "session.id", "value": {"stringValue": "otel-sess-1"}},
+                {"key": "event.name", "value": {"stringValue": "api_request"}},
+                {"key": "model", "value": {"stringValue": "claude-haiku-5"}},
+                {"key": "cost_usd", "value": {"doubleValue": 0.0004}},
+                {"key": "duration_ms", "value": {"intValue": 610}},
+                {"key": "input_tokens", "value": {"intValue": 300}},
+                {"key": "output_tokens", "value": {"intValue": 20}},
+                {"key": "cache_read_tokens", "value": {"intValue": 0}},
+                {"key": "cache_creation_tokens", "value": {"intValue": 0}},
+                {"key": "request_id", "value": {"stringValue": "req_011CUa2"}},
+                {"key": "query_source", "value": {"stringValue": "auxiliary"}}
+              ]
+            },
+            {
+              "timeUnixNano": "1760263204000000000",
+              "body": {"stringValue": "claude_code.api_request"},
+              "attributes": [
+                {"key": "session.id", "value": {"stringValue": "someone-elses-session"}},
+                {"key": "event.name", "value": {"stringValue": "api_request"}},
+                {"key": "model", "value": {"stringValue": "claude-sonnet-5"}},
+                {"key": "cost_usd", "value": {"doubleValue": 9.99}},
+                {"key": "input_tokens", "value": {"intValue": "999999"}},
+                {"key": "request_id", "value": {"stringValue": "req_unrelated"}}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
